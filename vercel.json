@@ -1,0 +1,6 @@
+{
+  "buildCommand": "cd artifacts/drama-app && pnpm run build",
+  "outputDirectory": "artifacts/drama-app/dist",
+  "installCommand": "pnpm install",
+  "framework": "vite"
+}
